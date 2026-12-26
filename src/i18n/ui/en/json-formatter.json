@@ -1,0 +1,11 @@
+{
+  "reset": "Reset",
+  "actionMode": "Mode",
+  "minify": "Minify",
+  "source": "Input",
+  "result": "Result",
+  "copy": "Copy",
+  "copied": "Copied",
+  "manual": "Select and copy",
+  "error": "Check the input and try again."
+}
